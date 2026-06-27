@@ -1,0 +1,118 @@
+.se {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.se-group {
+  background: var(--ink-900);
+  border: 1px solid var(--ink-700);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.se-group__head {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.se-group__name {
+  flex: 1;
+  background: var(--ink-800);
+  border: 1px solid var(--ink-border);
+  color: var(--ink-text-bright);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+}
+
+.se-group__name:focus-visible {
+  border-color: var(--accent-soft-border);
+  outline: none;
+}
+
+.se-group__remove {
+  background: transparent;
+  border: none;
+  color: var(--ink-text-dim);
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.se-group__remove:hover {
+  color: var(--danger);
+  background: rgba(251, 113, 133, 0.1);
+}
+
+.se-group__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.se-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-soft-border);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 8px 4px 10px;
+  border-radius: 999px;
+}
+
+.se-chip button {
+  background: transparent;
+  border: none;
+  color: var(--accent);
+  opacity: 0.7;
+  display: flex;
+  padding: 1px;
+}
+
+.se-chip button:hover {
+  opacity: 1;
+}
+
+.se-group__input-row {
+  display: flex;
+  gap: 6px;
+}
+
+.se-group__input {
+  flex: 1;
+  background: var(--ink-800);
+  border: 1px solid var(--ink-border);
+  color: var(--ink-text-bright);
+  font-size: 12.5px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+}
+
+.se-group__input:focus-visible {
+  border-color: var(--accent-soft-border);
+  outline: none;
+}
+
+.se-group__add {
+  background: var(--ink-700);
+  border: 1px solid var(--ink-border);
+  color: var(--ink-text);
+  border-radius: var(--radius-sm);
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+}
+
+.se-group__add:hover {
+  border-color: var(--accent-soft-border);
+  color: var(--accent);
+}

@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@500;600;700;800&display=swap');
+
+:root {
+  /* Builder shell (editor-like) */
+  --ink-950: #0a0d12;
+  --ink-900: #0e121a;
+  --ink-800: #141925;
+  --ink-700: #1b2230;
+  --ink-600: #262f40;
+  --ink-border: #2a3344;
+  --ink-text: #c9d2e3;
+  --ink-text-dim: #7e8aa3;
+  --ink-text-bright: #f1f4fa;
+
+  --accent: #5eead4;
+  --accent-dim: #2dd4bf;
+  --accent-soft: rgba(94, 234, 212, 0.12);
+  --accent-soft-border: rgba(94, 234, 212, 0.35);
+
+  --warn: #f0b429;
+  --danger: #fb7185;
+  --link: #7dd3fc;
+
+  /* Paper (resume canvas) */
+  --paper: #fefefd;
+  --paper-edge: #e7e5dc;
+  --paper-text: #1a1a1a;
+  --paper-text-soft: #44464c;
+  --paper-rule: #d8d6cd;
+
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-ui-tight: 'Inter Tight', 'Inter', sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  --shadow-card: 0 1px 2px rgba(0,0,0,0.4), 0 8px 24px -8px rgba(0,0,0,0.5);
+  --shadow-paper: 0 2px 8px rgba(0,0,0,0.3), 0 24px 48px -24px rgba(0,0,0,0.55);
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  background: var(--ink-950);
+  color: var(--ink-text);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input, textarea, select {
+  font-family: inherit;
+}
+
+a {
+  color: var(--link);
+}
+
+::selection {
+  background: var(--accent-soft-border);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.dark-scroll::-webkit-scrollbar { width: 10px; height: 10px; }
+.dark-scroll::-webkit-scrollbar-track { background: transparent; }
+.dark-scroll::-webkit-scrollbar-thumb {
+  background: var(--ink-600);
+  border-radius: 8px;
+}
+.dark-scroll::-webkit-scrollbar-thumb:hover { background: var(--ink-border); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@media print {
+  body * { visibility: hidden; }
+  #resume-print-area, #resume-print-area * { visibility: visible; }
+  #resume-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+}
